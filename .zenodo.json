@@ -1,0 +1,12 @@
+{
+  "title": "Replication package: Closer agreement, better forecasts? Collective intelligence in teams of AI agents",
+  "description": "Data and Python code for comparing Weles with 12 external models on 214 resolved questions. The package includes forecasts, outcomes, team votes and market benchmarks. The analysis compares two rounds of voting on 120 questions and reproduces Tables 1–4 and Figures 1–4.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {"name": "Janiszewski, Przemysław", "orcid": "0009-0007-3537-7923"},
+    {"name": "Trzcianowski, Krzysztof", "orcid": "0009-0000-7341-0105"}
+  ],
+  "keywords": ["collective intelligence", "AI agents", "probabilistic forecasting", "prediction markets", "Brier score", "reproducibility"]
+}

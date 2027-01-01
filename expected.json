@@ -1,0 +1,378 @@
+{
+  "models": [
+    {
+      "model": "Weles",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "0.0",
+      "brier": "0.1601",
+      "log_loss": "0.4764",
+      "hit_rate": "0.7336"
+    },
+    {
+      "model": "Gemini 4 Carbon",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "9.7",
+      "brier": "0.1896",
+      "log_loss": "0.5602",
+      "hit_rate": "0.7103"
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "12.6",
+      "brier": "0.1912",
+      "log_loss": "0.5693",
+      "hit_rate": "0.7009"
+    },
+    {
+      "model": "Gemini 4 Argon",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "11.8",
+      "brier": "0.1912",
+      "log_loss": "0.5558",
+      "hit_rate": "0.7056"
+    },
+    {
+      "model": "Kimi K3",
+      "benchmark_label": "max",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "11.3",
+      "brier": "0.1953",
+      "log_loss": "0.5963",
+      "hit_rate": "0.7383"
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "11.0",
+      "brier": "0.197",
+      "log_loss": "0.5835",
+      "hit_rate": "0.6916"
+    },
+    {
+      "model": "Claude Fable 5.2",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "10.1",
+      "brier": "0.1974",
+      "log_loss": "0.5773",
+      "hit_rate": "0.6916"
+    },
+    {
+      "model": "Grok 4.7",
+      "benchmark_label": "high fast",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "12.8",
+      "brier": "0.1979",
+      "log_loss": "0.5827",
+      "hit_rate": "0.6963"
+    },
+    {
+      "model": "GPT-6 Astra",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "11.2",
+      "brier": "0.1985",
+      "log_loss": "0.575",
+      "hit_rate": "0.6963"
+    },
+    {
+      "model": "Muse Wonder",
+      "benchmark_label": "high",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "16.1",
+      "brier": "0.2211",
+      "log_loss": "0.6402",
+      "hit_rate": "0.6402"
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "13.0",
+      "brier": "0.2216",
+      "log_loss": "0.6565",
+      "hit_rate": "0.6776"
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "14.6",
+      "brier": "0.2248",
+      "log_loss": "0.6629",
+      "hit_rate": "0.6449"
+    },
+    {
+      "model": "GPT-6 Luna",
+      "benchmark_label": "medium",
+      "resolved": "214",
+      "forecasts": "214",
+      "gap_pp": "20.8",
+      "brier": "0.2469",
+      "log_loss": "0.7044",
+      "hit_rate": "0.6168"
+    }
+  ],
+  "article": [
+    {
+      "group": "all",
+      "n": "214",
+      "yes": "90",
+      "weles": "0.1601",
+      "loss": "0.4764",
+      "hit": "0.7336",
+      "mean12": "0.1927",
+      "mean_loss": "0.5618",
+      "mean_hit": "0.6963",
+      "market_or_mean": "0.1877"
+    },
+    {
+      "group": "market",
+      "n": "87",
+      "yes": "40",
+      "weles": "0.1895",
+      "loss": "0.5522",
+      "hit": "0.7011",
+      "mean12": "0.2082",
+      "mean_loss": "0.5997",
+      "mean_hit": "0.6437",
+      "market_or_mean": "0.1958"
+    },
+    {
+      "group": "other",
+      "n": "127",
+      "yes": "50",
+      "weles": "0.14",
+      "loss": "0.4245",
+      "hit": "0.7559",
+      "mean12": "0.1821",
+      "mean_loss": "0.5359",
+      "mean_hit": "0.7323",
+      "market_or_mean": "0.1821"
+    }
+  ],
+  "markets": [
+    {
+      "venue": "kalshi",
+      "forecast": "market",
+      "n": "40",
+      "brier": "0.1979",
+      "log_loss": "0.585",
+      "hit_rate": "0.675"
+    },
+    {
+      "venue": "kalshi",
+      "forecast": "Weles",
+      "n": "40",
+      "brier": "0.193",
+      "log_loss": "0.5682",
+      "hit_rate": "0.675"
+    },
+    {
+      "venue": "polymarket",
+      "forecast": "market",
+      "n": "47",
+      "brier": "0.194",
+      "log_loss": "0.5543",
+      "hit_rate": "0.6596"
+    },
+    {
+      "venue": "polymarket",
+      "forecast": "Weles",
+      "n": "47",
+      "brier": "0.1865",
+      "log_loss": "0.5385",
+      "hit_rate": "0.7234"
+    },
+    {
+      "venue": "combined",
+      "forecast": "market",
+      "n": "87",
+      "brier": "0.1958",
+      "log_loss": "0.5684",
+      "hit_rate": "0.6667"
+    },
+    {
+      "venue": "combined",
+      "forecast": "Weles",
+      "n": "87",
+      "brier": "0.1895",
+      "log_loss": "0.5522",
+      "hit_rate": "0.7011"
+    }
+  ],
+  "futuresearch": [
+    {
+      "model": "Weles",
+      "pairs": "15",
+      "brier": "0.1283",
+      "log_loss": "0.3891",
+      "hit_rate": "0.8"
+    },
+    {
+      "model": "FutureSearch",
+      "pairs": "15",
+      "brier": "0.2086",
+      "log_loss": "0.6084",
+      "hit_rate": "0.6"
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Forecast target",
+        "Contract",
+        "Asset only",
+        "Neither",
+        "Total"
+      ],
+      [
+        "Asset price",
+        "34",
+        "64",
+        "3",
+        "101"
+      ],
+      [
+        "Other event",
+        "53",
+        "0",
+        "60",
+        "113"
+      ],
+      [
+        "Total",
+        "87",
+        "64",
+        "63",
+        "214"
+      ]
+    ],
+    [
+      [
+        "Change > threshold (pp)",
+        "Middle three",
+        "All five",
+        "Both rules",
+        "One rule only"
+      ],
+      [
+        "0",
+        "53",
+        "82",
+        "53",
+        "29"
+      ],
+      [
+        "0.10",
+        "45",
+        "51",
+        "34",
+        "28"
+      ],
+      [
+        "0.25",
+        "32",
+        "22",
+        "20",
+        "14"
+      ],
+      [
+        "1.00",
+        "1",
+        "2",
+        "1",
+        "1"
+      ]
+    ],
+    [
+      [
+        "Days",
+        "Questions",
+        "Weles",
+        "Model mean",
+        "Market"
+      ],
+      [
+        "1–7",
+        "46",
+        "0.196",
+        "0.202",
+        "0.198"
+      ],
+      [
+        "8–30",
+        "26",
+        "0.162",
+        "0.190",
+        "0.166"
+      ],
+      [
+        "31–50",
+        "15",
+        "0.216",
+        "0.260",
+        "0.241"
+      ],
+      [
+        "All",
+        "87",
+        "0.189",
+        "0.208",
+        "0.196"
+      ]
+    ],
+    [
+      [
+        "Contrast",
+        "n",
+        "Dates",
+        "Mean Δ",
+        "Lower",
+        "Upper"
+      ],
+      [
+        "Vote − mean",
+        "115",
+        "25",
+        "0.00700",
+        "0.00135",
+        "0.01136"
+      ],
+      [
+        "Final − mean",
+        "115",
+        "25",
+        "0.00101",
+        "−0.00592",
+        "0.01639"
+      ],
+      [
+        "Final − raw",
+        "134",
+        "21",
+        "0.00018",
+        "−0.00442",
+        "0.00955"
+      ]
+    ]
+  ]
+}

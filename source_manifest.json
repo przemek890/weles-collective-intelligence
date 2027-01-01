@@ -1,0 +1,62 @@
+[
+  {
+    "path": "data/asset-prices.csv",
+    "source": "Frozen Yahoo Finance bars and Weles asset benchmark inputs. UTC dates for bar end and forecast, with time to expiry in years.",
+    "sha256": "08280cdc16e5eaa9579eeb961eefcbe539baf34cba7b0b62b7c9967ea3e9f98c"
+  },
+  {
+    "path": "data/calibration.csv",
+    "source": "Weles calibration inputs, fitted coefficients, matched contract prices where applicable, and final probabilities for scoring.",
+    "sha256": "ad7fcbaf81d46be4149a9216e8dfd80b2ccf317b0b6985bfa17398b997563c8d"
+  },
+  {
+    "path": "data/costs.csv",
+    "source": "Illustrative USD costs under the subscription and list-price assumptions used in the study.",
+    "sha256": "e14b44c12db63631db1480cbada24c34f08d042c9fa8dfd1c39d7631a4681623"
+  },
+  {
+    "path": "data/futuresearch.csv",
+    "source": "FutureSearch probabilities paired with Weles panel probabilities by question.",
+    "sha256": "b6ead513b8ed8874fedf37c92f8ca287a7b2331a360e65874c09156a2362b5ad"
+  },
+  {
+    "path": "data/panel.csv",
+    "source": "Weles benchmark probabilities using the study pooling and matched-contract rules, twelve external forecast series and confirmed binary outcomes.",
+    "sha256": "3de66691545c609a4b82ac0b1558f7c6c4c95c5c99197d21d856a1f4a8667f15"
+  },
+  {
+    "path": "data/questions.csv",
+    "source": "English question texts, dates, classifications, outcome sources and verification dates, including contract-level Kalshi settlement records.",
+    "sha256": "726116d7f326cbf3b4f88aefe363393ff6724331c9ebcb3dd6dd08f2bd63923f"
+  },
+  {
+    "path": "data/quotes.csv",
+    "source": "Polymarket probability history and Kalshi candlesticks for YES contracts, with UTC dates for quotes, forecasts and available bid and ask observations.",
+    "sha256": "58ea7131d21fe59587ec8675456ef52d2a7ced6521a40faa2a4924a0ee5ba7f8"
+  },
+  {
+    "path": "data/role_modes.csv",
+    "source": "Weles session logs linking research roles to operating modes.",
+    "sha256": "d197b8c5b1cb8fe9262b59c2c23aa4a404cd620132ed22def11d3069548a191a"
+  },
+  {
+    "path": "data/rounds.csv",
+    "source": "Final Weles agent votes for all questions and first-round votes for paired comparisons.",
+    "sha256": "76cd205e9ec34499453249d89ba3fef6a4f973220658d83ce05d5a162b757266"
+  },
+  {
+    "path": "data/settings.csv",
+    "source": "Model labels and settings displayed in the Weles benchmark table.",
+    "sha256": "de64c0116fc86495852f412e0a71f3f234ad9c15fe20707a7b4c7670a7b1be11"
+  },
+  {
+    "path": "data/stages.csv",
+    "source": "Weles initial estimates, research roles and full-precision final probabilities for the stage comparison.",
+    "sha256": "815e46b2b43e29d43e69eb263fe1fb5e02d28f15283b5f73791fff411f746b5a"
+  },
+  {
+    "path": "expected.json",
+    "source": "Numerical reference values for Tables 1–4 and the model, aggregate, market and FutureSearch comparisons.",
+    "sha256": "c4bafb12cbc5a2bb900b410bb3cc27b903038af7229db3824efc1a42e95018a3"
+  }
+]

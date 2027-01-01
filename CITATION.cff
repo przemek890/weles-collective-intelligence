@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this dataset when using the replication data or code."
+title: "Closer agreement, better forecasts? Collective intelligence in teams of AI agents. Replication data and code"
+type: dataset
+version: "1.0.0"
+authors:
+  - family-names: Janiszewski
+    given-names: Przemysław
+    orcid: "https://orcid.org/0009-0007-3537-7923"
+  - family-names: Trzcianowski
+    given-names: Krzysztof
+    orcid: "https://orcid.org/0009-0000-7341-0105"
+license: CC-BY-4.0
